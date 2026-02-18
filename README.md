@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Real-Time Posture & Behavioral Risk Prediction System
 
 This project implements a **real-time, offline AI system** that monitors posture and behavioral patterns using a webcam and predicts potential risks such as slouching, fatigue, and repetitive hand habits.
@@ -70,3 +71,6 @@ Press ESC to stop
 View session summary in terminal
 
 
+=======
+# AI_TASK_5
+>>>>>>> 2ea367c90167760a7b647458bfe3c73a0282bf26
